@@ -12,6 +12,7 @@ Website: [welthus.com](https://welthus.com) | Contact: `research@welthus.com`
 | [`welthus-minif2f-lean4`](https://github.com/welthusai/welthus-minif2f-lean4) | Machine-checked `0-sorry` Lean 4 formal proofs | `1,228` verified `.lean` proofs (`215/488 = 44.06%` `MiniF2F` coverage) with 1-command verifier |
 | [`welthus-harness`](https://github.com/welthusai/welthus-harness) | Deterministic execution & verification harness | `LiveCodeBench` `60.57%` (`+11.25 pp` Hard, `p=0.0289`) & `63.43%` cascade (`p=0.0015`); `HumanEval+` `92.68%` (`+1.83 pp`) |
 | [`welthus-shield`](https://github.com/welthusai/welthus-shield) | Sub-millisecond Python AST, SSRF & secret guard | `< 1 ms` deterministic payload verification with SHA-256 receipts |
+| [`welthus-verifier-8b`](https://github.com/welthusai/welthus-verifier-8b) | LoRA verifier adapter on `Qwen/Qwen3-8B` | `80.72%` held-out defect/security audit (`+13.65 pp` vs `67.07%` base; `79.88%` `HumanEval` tradeoff; `0` contamination) |
 
 ## Engineering Principles
 
